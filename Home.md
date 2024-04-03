@@ -2,51 +2,51 @@
 
 ### Simulacra
 
-* [Rei A0]()
-* [Asuka A0]
-* [Yanuo A0]
-* [Plotti A0]
-* [Brevey A0]
-* [Yan Miao A0]
-* [Nan Yin A0]
-* [Ling Han A0]
-* [Fei Se A0]
-* [Huang A0]
-* [Ming Jing A0]
-* [Yu Lan A0]
-* [Liu Huo A0]
-* [Rubilia A0]
-* [Gnonno A0]
-* [Fiona A0]
-* [Icarus A0]
-* [Lan A0]
-* [Fenrir A0]
-* [Umi A0]
-* [Alyss A0]
-* [Annabella A0]
-* [Tian Lang A0]
-* [Lyra A0]
-* [Lin A0]
-* [Saki Fuwa A0]
-* [Ruby A0]
-* [Cobalt-B A0]
-* [Claudia A0]
-* [Frigg A0]
-* [Nemesis A0]
-* [Cocoritter A0]
-* [Crow A0]
-* [Huma A0]
-* [King A0]
-* [Meryl A0]
-* [Samir A0]
-* [Shiro A0]
-* [Tsubasa A0]
-* [Zero A0](https://github.com/soevielofficial/tof-assets/tree/main/Characters/Player/male_01/ssr/mimicry_fashion_01)
-* [Bai Ling A0]
-* [Echo A0]
-* [Ene A0]
-* [Hilda A0]
-* [Pepper A0]
+* [Rei]()
+* [Asuka]()
+* [Yanuo]()
+* [Plotti]()
+* [Brevey]()
+* [Yan Miao]()
+* [Nan Yin]()
+* [Ling Han]()
+* [Fei Se]()
+* [Huang]()
+* [Ming Jing]()
+* [Yu Lan]()
+* [Liu Huo]()
+* [Rubilia]()
+* [Gnonno]()
+* [Fiona]()
+* [Icarus]()
+* [Lan]()
+* [Fenrir]()
+* [Umi]()
+* [Alyss]()
+* [Annabella]()
+* [Tian Lang]()
+* [Lyra]()
+* [Lin]()
+* [Saki Fuwa]()
+* [Ruby]()
+* [Cobalt-B]()
+* [Claudia]()
+* [Frigg]()
+* [Nemesis]()
+* [Cocoritter]()
+* [Crow]()
+* [Huma]()
+* [King]()
+* [Meryl]()
+* [Samir]()
+* [Shiro]()
+* [Tsubasa]()
+* [Zero](https://github.com/soevielofficial/tof-assets/tree/main/Characters/Player/male_01/ssr/mimicry_fashion_01)
+* [Bai Ling]()
+* [Echo]()
+* [Ene]()
+* [Hilda]()
+* [Pepper]()
 
 ### Monster
 
@@ -55,3 +55,52 @@
 ### Outfit
 
 ### Weapon
+
+* [Salvation]()
+* [Spear of Longinus]()
+* [Wicked]()
+* [EP-7000 Skyfire]()
+* [Pactcrest ☆ Metz]()
+* [Equilibrium]()
+* [Purple Bamboo]()
+* [Alabaster Tiger]()
+* [Endless Bloom]()
+* [Azure Dragon]()
+* [Onyx Tortoise]()
+* [Unity]()
+* [Pine Comet]()
+* [Lost Art]()
+* [Mini Hurricane]()
+* [Moonstar Bracelet]()
+* [Precious One]()
+* [Vermilion Bird]()
+* [Gleipnir]()
+* [Mobius]()
+* [Unyielding Wing]()
+* [Clover Cross]()
+* [Thunderbreaker]()
+* [Vesper]()
+* [Shadoweave]()
+* [Heartstream]()
+* [Spark]()
+* [Flaming Revolver]()
+* [Guren Blade]()
+* [Balmung]()
+* [Venus]()
+* [Absolute Zero]()
+* [Thunderblades]()
+* [Molten Shield V2]()
+* [Scythe of the Crow]()
+* [Rosy Edge]()
+* [Dual EM Stars]()
+* [Chakram of the Seas]()
+* [Icewind Arrow]()
+* [Negating Cube]()
+* [Nightingale's Feather]()
+* [Thunderous Halberd]()
+* [Pummeler]()
+* [The Terminator]()
+* [Staff of Scars]()
+* [Composite Bow]()
+* [EM Blade]()
+* [Frosted Spear]()
