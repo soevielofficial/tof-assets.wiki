@@ -61,9 +61,9 @@ If Character folder is has named L1 or L2 then that means the character's skin f
 |Nan Yin|49|
 |Zeke|50|
 
-### Monster (SOON)
+### Monster
 
-### NPC (SOON)
+### NPC
 
 ### Outfit
 
