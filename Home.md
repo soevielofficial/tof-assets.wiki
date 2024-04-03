@@ -38,8 +38,15 @@
 [Huma A0]
 [King A0]
 [Meryl A0]
-[Fiona A0]
-[Fiona A0]
+[Samir A0]
+[Shiro A0]
+[Tsubasa A0]
+[Zero A0]
+[Bai Ling A0]
+[Echo A0]
+[Ene A0]
+[Hilda A0]
+[Pepper A0]
 
 ### Monster
 
