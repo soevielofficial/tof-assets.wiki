@@ -6,7 +6,9 @@
 [Zero A0]
 [Zero A0]
 [Zero A0]
-v
+[Zero A0]
+[Zero A0]
+[Zero A0]
 ### Monster
 
 ### NPC
