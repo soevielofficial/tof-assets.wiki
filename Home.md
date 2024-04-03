@@ -2,7 +2,7 @@
 
 ### Simulacra
 
-[Rei A0]
+[Rei A0]()
 [Asuka A0]
 [Yanuo A0]
 [Plotti A0]
@@ -41,7 +41,7 @@
 [Samir A0]
 [Shiro A0]
 [Tsubasa A0]
-[Zero A0]
+[Zero A0](https://github.com/soevielofficial/tof-assets/tree/main/Characters/Player/male_01/ssr/mimicry_fashion_01)
 [Bai Ling A0]
 [Echo A0]
 [Ene A0]
