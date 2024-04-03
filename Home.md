@@ -1,3 +1,5 @@
+### Avatar
+
 ### Character
 If Character folder is has named L1 or L2 then that means the character's skin folder.
 
