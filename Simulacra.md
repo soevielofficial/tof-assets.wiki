@@ -1,4 +1,4 @@
-### [Ji Yu](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_68)
+[Ji Yu](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_68)
 ### [Rei](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_56)
 ### [Asuka](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_55)
 ### [Yanuo](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_54)
