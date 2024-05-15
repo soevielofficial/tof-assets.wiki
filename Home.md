@@ -1,38 +1,46 @@
-### Avatar
-
-### Simulacra
-
+## Simulacra
+### 3.8
 * [Ji Yu](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_68)
+
+### 3.7
 * [Rei](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_56)
 * [Asuka](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_55)
+
+### 3.6
 * [Yanuo](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_54)
 * [Plotti](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_53)
+
+### 3.5
 * [Brevey](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_52)
 * [Yan Miao](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_46)
+
+### 3.4
 * [Nan Yin](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_49)
+
+### 3.3
 * [Ling Han](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_43)
 * [Fei Se](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_51)
-* [Huang]()
+* [Huang](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_39)
 * [Ming Jing]()
-* [Yu Lan]()
-* [Liu Huo]()
-* [Rubilia]()
-* [Gnonno]()
-* [Fiona]()
+* [Yu Lan](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_38)
+* [Liu Huo](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_37)
+* [Rubilia](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_48)
+* [Gnonno](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_41)
+* [Fiona](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_36)
 * [Icarus]()
-* [Lan]()
-* [Fenrir]()
-* [Umi]()
-* [Alyss]()
-* [Annabella]()
+* [Lan](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_34)
+* [Fenrir](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_27)
+* [Umi](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_31)
+* [Alyss](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_30)
+* [Annabella](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_26)
 * [Tian Lang]()
-* [Lyra]()
-* [Lin]()
-* [Saki Fuwa]()
-* [Ruby]()
+* [Lyra](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_24)
+* [Lin](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_23)
+* [Saki Fuwa](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_22)
+* [Ruby](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_21)
 * [Cobalt-B]()
-* [Claudia]()
-* [Frigg]()
+* [Claudia](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_12)
+* [Frigg](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_28)
 * [Nemesis]()
 * [Cocoritter]()
 * [Crow]()
@@ -49,10 +57,9 @@
 * [Hilda]()
 * [Pepper]()
 
-### Outfit
-
 ### Weapon
 
+* [Freeflow]()
 * [Salvation]()
 * [Spear of Longinus]()
 * [Wicked]()
