@@ -2,15 +2,16 @@
 
 ### Simulacra
 
-* [Rei]()
-* [Asuka]()
-* [Yanuo]()
-* [Plotti]()
-* [Brevey]()
-* [Yan Miao]()
-* [Nan Yin]()
-* [Ling Han]()
-* [Fei Se]()
+* [Ji Yu](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_68)
+* [Rei](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_56)
+* [Asuka](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_55)
+* [Yanuo](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_54)
+* [Plotti](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_53)
+* [Brevey](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_52)
+* [Yan Miao](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_46)
+* [Nan Yin](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_49)
+* [Ling Han](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_43)
+* [Fei Se](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_51)
 * [Huang]()
 * [Ming Jing]()
 * [Yu Lan]()
@@ -47,10 +48,6 @@
 * [Ene]()
 * [Hilda]()
 * [Pepper]()
-
-### Monster
-
-### NPC
 
 ### Outfit
 
