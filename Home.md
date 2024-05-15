@@ -1,6 +1,6 @@
 ## Simulacra
-### Version 3.8
-* [Ji Yu](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_68)
+
+### [Ji Yu](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_68)
 
 ### Version 3.7
 * [Rei](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_56)
