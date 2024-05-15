@@ -19,27 +19,49 @@
 
 ### 3.3
 * [Ling Han](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_43)
-* [Fei Se](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_51)
+
+### 3.2
 * [Huang](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_39)
+* [Fei Se](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_51)
+
+### 3.1
 * [Ming Jing]()
+
+### 3.0
 * [Yu Lan](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_38)
 * [Liu Huo](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_37)
+
+### 2.5
 * [Rubilia](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_48)
 * [Gnonno](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_41)
+
+### 3.3
 * [Fiona](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_36)
 * [Icarus]()
 * [Lan](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_34)
+
+### 3.3
 * [Fenrir](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_27)
 * [Umi](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_31)
 * [Alyss](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_30)
+
+### 3.3
 * [Annabella](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_26)
 * [Tian Lang]()
 * [Lyra](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_24)
+
+### 3.3
 * [Lin](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_23)
+
+### 3.3
 * [Saki Fuwa](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_22)
 * [Ruby](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_21)
+
+### 3.3
 * [Cobalt-B]()
 * [Claudia](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_12)
+
+### 3.3
 * [Frigg](https://github.com/soevielofficial/tof-assets/tree/main/Simulacra/mimicry_fashion_28)
 * [Nemesis]()
 * [Cocoritter]()
@@ -57,7 +79,7 @@
 * [Hilda]()
 * [Pepper]()
 
-### Weapon
+## Weapon
 
 * [Freeflow]()
 * [Salvation]()
